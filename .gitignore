@@ -1,0 +1,40 @@
+# Secrets and environment — NEVER commit real credentials
+.env
+
+# Claude Code local settings (machine-specific, may contain local paths)
+.claude/
+
+# Internal security audit documents — not for public repos
+SECURITY-ISSUE-*.md
+servicenow-mcp-audit-report-detailed.md
+TODO.md
+
+# Local test / scratch scripts
+smoke_test.py
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+dist/
+build/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
